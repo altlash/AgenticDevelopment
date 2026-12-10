@@ -1,0 +1,20 @@
+# Editor and OS
+.obsidian/
+.trash/
+.DS_Store
+Thumbs.db
+
+# Generated or private run output
+Overnight Reports/
+*.log
+*.copied
+
+# Usage logs and rollups stay local (they hold project names)
+usage.jsonl
+agentic-usage.csv
+
+# Secrets and local overrides
+.env
+.env.*
+*.local.md
+settings.local.json
