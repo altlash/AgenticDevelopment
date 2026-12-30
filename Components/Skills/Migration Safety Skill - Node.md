@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: checking-node-migrations
 category: skill
@@ -1970,3 +1970,7 @@ Caveats: the agents are the same model family that wrote the skill; reviewers ra
 ### Sources
 
 PostgreSQL 16.15 behavior observed locally on 2026-10-02; public documentation for PostgreSQL locking and `ALTER TABLE`, and for Prisma, Drizzle, Knex and node-pg-migrate migrations, read via summaries on 2026-10-02 (a first Prisma fetch described a different version, so Prisma facts were re-checked and the 7 versus 8 RC split is stated in the references).
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

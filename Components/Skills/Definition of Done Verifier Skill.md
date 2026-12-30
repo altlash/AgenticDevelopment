@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: verifying-before-done
 category: skill
@@ -449,3 +449,7 @@ Caveats: the agents are the same model family that wrote the skill; the project 
 - **Dependencies on stubs.** [[PR Description Skill]] and [[Release Readiness Skill]] are built.
 
 **Audit 2026-10-01:** Static checks passed (frontmatter parses, name within limits, 97 lines, all three references present and linked one level deep, `NOTICE.md` in *Setup*, fences intact, no publish-safe hits or odd whitespace). On a fixture git repo with a committed branch, an uncommitted edit and an untracked file, `git diff <base>...HEAD` (the form in `commands.md`) missed the uncommitted edit, contradicting "uncommitted changes count"; `commands.md` now uses `git diff $(git merge-base <base> HEAD)` plus `git status`, verified on the fixture. An offline Gradle run showed `test NO-SOURCE` with BUILD SUCCESSFUL, so `commands.md` now names it as zero tests; `UP-TO-DATE` and `cleanTest test` behaved as described. Jest runs confirmed the zero-tests, skipped-count and `--watchAll=false` / `CI=true` forms. Also fixed a sentence fragment in the allowed-commands rule and added "partial" to the description's result list (1.2). Not runnable here: Gradle with JUnit and any Maven goal (Maven Central blocked, no local cache), Cucumber and Terraform commands. Same day, trigger pass (version 1.3): the description was narrowed so it no longer claims requests that belong to a neighbouring skill, and now names that skill. Checked with a blind skill-selection test over 66 sample requests (ambiguous picks across all skills fell from 23 to 11; every remaining overlap is a deliberate handoff).
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

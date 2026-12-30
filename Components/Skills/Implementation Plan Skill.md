@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: writing-implementation-plans
 category: skill
@@ -306,3 +306,7 @@ Caveat: the agents are the same model family that wrote the skill, and nothing r
 - **Shared format with the executors.** [[Inline Plan Execution Skill]] and [[Subagent-Driven Execution Skill]] read this header (Spec, Written against, Global constraints, Unverified) and the `Expected:` lines, and never tick the checkboxes. [[Planning with Files Skill]] covers long work with no plan, using the executors' run record.
 - **Without the execution skills installed,** the handoff question falls back to working through the tasks inline.
 - **Upstream drift.** Compare against Superpowers `writing-plans` occasionally.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. In the 2026-12-11 work on a React Native app, a saved implementation plan in the skill's format shows it was used, though the usage log has no entry for it. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

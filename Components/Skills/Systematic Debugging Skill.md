@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: debugging-by-root-cause
 category: skill
@@ -397,3 +397,7 @@ Caveats: the agents are the same model family that wrote the skill; the test pro
 - **Related skills.** [[Behavioral Guardrails Skill]], the two execution skills and [[Incident Triage and Runbook Skill]] are built.
 
 **Audit 2026-10-01:** Extracted the `SKILL.md`, `NOTICE.md` and five references; frontmatter parses (name 23 characters, description 564, portable keys only), body 82 lines, all five referenced files present, no wikilinks, client names, personal paths or odd whitespace. Ran `git bisect run npm test` on a fixture repo with a misnamed environment variable (found the bad commit), `npm ls`, and `npm ci` (needs a lockfile, as expected). `./gradlew clean test`, `./gradlew dependencies` and `mvn dependency:tree` were not runnable here (Maven Central and the Gradle portal are blocked). Fixed the Spring reference: `hibernate.generate_statistics` as written is ignored in a Spring Boot properties file, so it now says `spring.jpa.properties.hibernate.generate_statistics=true`, and the bind-parameter TRACE logger is named for Hibernate 6 and 5. Bumped to 1.2. Same day, trigger pass (version 1.3): the description was narrowed so it no longer claims requests that belong to a neighbouring skill, and now names that skill. Checked with a blind skill-selection test over 66 sample requests (ambiguous picks across all skills fell from 23 to 11; every remaining overlap is a deliberate handoff).
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

@@ -2,7 +2,7 @@
 
 A working collection of definitions and design notes for agentic coding with Claude Code: **skills**, **hooks**, **subagents** and **playbooks**, each written up as a note with the reasoning behind it. It is documentation first. You read a note, decide whether the idea fits your project, and copy the definition you want into your own `.claude/` folder.
 
-It is a work in progress and says so. Every item carries a maturity stage, and nothing here has been promoted past the first stage yet.
+It is a work in progress and says so. Every item carries a maturity stage, and most of it is still at the first stage. Some skills, subagents and hooks are now `incubating`.
 
 ## What is in here
 
@@ -23,15 +23,15 @@ Every note has a `maturity` field in its frontmatter. That field is the source o
 |---|---|
 | `idea` | Being fleshed out: a stub with a build brief, or a draft not yet judged ready to try. |
 | `candidate` | Complete enough to try, but not in use. A holding stage. |
-| `incubating` | In real use on a project. Usage and evaluation evidence is being collected. |
+| `incubating` | Installed on a real project and under test. Usage and evaluation evidence is being collected. |
 | `stable` | Passed the stable gate. Changes are versioned. |
 | `retired` | No longer recommended. Kept, with a pointer to what replaced it. |
 
-Every note started at `idea` on 2026-12-06. Notes move one at a time, and each move is recorded under a `## Promotion log` heading at the bottom of the note with the evidence for it. The gates for each move are in [CONTRIBUTING.md](CONTRIBUTING.md).
+Every note started at `idea` on 2026-12-06. Notes move one at a time (installing a set on a project moves them together), and each move is recorded under a `## Promotion log` heading at the bottom of the note with the evidence for it. The gates for each move are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## How honest the testing claims are
 
-Each built note says what it was tested on. In short: the scripts were run against throwaway repositories, the skills were run as subagent trials on invented projects, and several checkers were run against real tool versions. The hooks and skills have **not** yet been run in day-to-day work, which is exactly what the `incubating` stage is for. Treat anything here as a starting point to review, not a drop-in.
+Each built note says what it was tested on. In short: the scripts were run against throwaway repositories, the skills were run as subagent trials on invented projects, and several checkers were run against real tool versions. Day-to-day use has only just begun: notes at `incubating` are installed on a real project, and each one's promotion log says whether a run has been confirmed. No evaluation notes exist yet. Treat anything here as a starting point to review, not a drop-in.
 
 ## Using a note
 

@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: test-gate-typescript
 category: hook
@@ -413,3 +413,7 @@ The `agent`-type alternative from [[Test Gate Hook - Java]] works here unchanged
   - a newly broken `apps/api:test` blocked, then gave up on the next attempt with no change;
   - a fixed tree passed.
   - End-to-end, a gave-up requirement triggered a re-baseline, so the requirements after it weren't blocked by the same failure.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Registered on a React Native app; its last-green marker from 2026-12-11 shows it ran. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

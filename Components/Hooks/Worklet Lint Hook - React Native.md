@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: worklet-lint
 category: hook
@@ -467,3 +467,7 @@ Worklet/Skia checks for src/StickerCanvas.tsx (Reanimated 4):
 - [ ] **Point Layer 2 at the canvas skill and reviewer.** Change the Stop agent's `reason` text so a flagged file says to follow [[Canvas Skill - React Native]] and to run the `canvas-reviewer` subagent on it. Not done yet; the hook was left unchanged.
 - [ ] **Rule ideas from the canvas review checklist** that are mechanical enough for Layer 1: a commit call in an `onEnd` of a gesture that is part of a simultaneous group; a `useFonts` call inside a component rendered per item; `makeImageSnapshot` used in a function named like an export. Decide whether they are worth the false-positive risk.
 - [ ] **Purchases skill and reviewer.** The hook already flags `Purchases.*` calls inside worklets. Point that finding's reason at [[Purchases Skill - React Native]] and, for purchase files, at [[Purchases Reviewer Subagent - React Native]].
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Registered on a React Native app; its state files from 2026-12-11 show it ran. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

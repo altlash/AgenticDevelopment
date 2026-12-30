@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: secret-pii-guard
 category: hook
@@ -320,3 +320,7 @@ exit 0
 - **Complements, doesn't replace, [[Protected File Guard Hook - Java]].** That hook keeps Claude from touching a fixed list of sensitive *paths* regardless of content; this hook catches sensitive *content* regardless of path. A `.env` file isn't on Protected File Guard's list (it's meant to be edited, just never leaked) — this hook is what actually covers it.
 - **Unattended runs:** both guards write the *pattern label* (never the matched text) to the run journal (see [[Overnight Mode Hook]]), and the context-side denial tells Claude to record a `needs-you` item if the task genuinely needs that credential. At night that's the difference between "Claude silently skipped the payment integration" and a morning report that says *"needs the RevenueCat sandbox key in `.env.local`."*
 - **Tested 2026-10-01** with 60 table-driven cases across both guards, all passing (the original passed 28). The cases cover every key format, private keys in four PEM/PGP flavours, a symlinked `.env`, a 3 MB file, paths with spaces, `cat`/`head`/`tail` of secret files, MultiEdit/NotebookEdit, false positives that must pass (serialVersionUID, ms timestamps, UUIDs, CSS class names, `process.env` references, placeholders), and fail-closed behaviour with `jq`, `file`, or the library missing. Denial reasons and journal entries were checked to never contain the secret.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Registered on a React Native app; no run has been confirmed from project files. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

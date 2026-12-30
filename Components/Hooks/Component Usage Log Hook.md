@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-07
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: usage-log
 category: hook
@@ -322,3 +322,7 @@ rm -f "$LOG" "$LOG.copied"; out=$("$R"); ok "no log: friendly message" "$out" "n
 echo; echo "passed=$pass failed=$fail"
 rm -rf "$D"
 ```
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Registered on a React Native app; it wrote usage log entries there on 2026-12-11. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

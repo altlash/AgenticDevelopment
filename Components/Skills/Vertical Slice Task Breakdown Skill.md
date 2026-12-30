@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: slicing-work-vertically
 category: skill
@@ -268,3 +268,7 @@ Caveats: the subagents are the same model family that wrote the skill, so this i
 - **Evaluate properly.** Use the baseline comparison described in [[Skill]] (same prompts with and without the skill, fresh sessions) on two or three real specs once available.
 
 **Audit 2026-10-01:** frontmatter (portable keys, name, 672-character description), the 88-line limit, fences and the publish-safe pass checked; no scripts to run. The `gh` claim was checked: v2.94.0 has `gh issue create --parent`, `--blocked-by` and `--type`, and `gh issue edit --add-sub-issue` and `--add-blocked-by`; v2.89.0 has none of them, so the fallback is needed. The publish step itself was not runnable here (no tracker access). Note fixes only: the stale "version 1.3" caveat, and the pointer to where the acceptance-criteria format lives. `SKILL.md` unchanged at 1.4. Same day, trigger pass (version 1.5): the description was narrowed so it no longer claims requests that belong to a neighbouring skill, and now names that skill. Checked with a blind skill-selection test over 66 sample requests (ambiguous picks across all skills fell from 23 to 11; every remaining overlap is a deliberate handoff).
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

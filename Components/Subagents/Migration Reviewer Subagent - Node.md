@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: node-migration-reviewer
 category: subagent
@@ -153,3 +153,7 @@ None. Original.
 
 - [ ] **Foundational Subagent note.** Still missing in this vault; link the reviewers to it when written.
 - [ ] **Cost.** Measure a real review and set `maxTurns` and scope limits.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

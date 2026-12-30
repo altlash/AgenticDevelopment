@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: designing-before-building
 category: skill
@@ -269,3 +269,7 @@ Caveat: the subagents are the same model family that wrote the skill, and versio
 - **Approver name is optional.** If audits need one, change the Status line in section 6.
 - **Not yet chained.** If stopping at approval proves tedious, a light "next step" line could be added, but that reverses a confirmed decision.
 - **Upstream drift.** Compare against Superpowers `brainstorming` occasionally; it changes often. Record what you take or reject.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: reviewing-code-changes
 category: skill
@@ -483,3 +483,7 @@ Caveats: same model family wrote and tested the skill; the real dispatch path wa
 - **GitHub posting** was not exercised. The pending-review call through `gh api` or a connector needs checking against a real repository.
 - **Checklists are starting points,** not tried on real changes.
 - **Dependencies on stubs.** The two execution skills are stubs; PR Description is built; Test Gap Analysis is built but not yet wired into the reviewer. The Convention Extractor is built and the reviewer now reads `docs/conventions.md` (1.2), but the wiring has not been tried on a real repository.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the usage log shows the user invoked it there on 2026-12-11. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

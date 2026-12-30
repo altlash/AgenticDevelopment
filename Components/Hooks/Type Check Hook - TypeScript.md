@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: type-check
 category: hook
@@ -224,3 +224,7 @@ It fires in parallel with [[Format & Lint Hook - TypeScript (Prettier + ESLint)]
 - **The baseline can go stale** after a branch switch or changes made outside Claude. Deleting `.claude/hooks/state/tsc-baseline-*.txt` is always safe: the next run is a "first run" again and reports only the edited file.
 - **tsconfig errors show up as "new" errors.** A broken `tsconfig.json` produces `TS6046`-style diagnostics in the same format, so they're reported as new errors introduced by the edit. That's accurate enough, since the edit did break the check.
 - **Tested 2026-09-28** on TypeScript 5.9 and 7.0 (the native Go compiler, which uses the same `file(line,col): error TSxxxx:` output format under `--pretty false`) on a Babel/Jest project: first run, a signature change that broke a *caller* in another file (reported against `src/transform.ts` while `src/util.ts` was the file edited), revert (reported as "cleared"), line shift (not reported as new), broken tsconfig, and non-TS files (ignored).
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Registered on a React Native app; its state files from 2026-12-11 show it ran. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

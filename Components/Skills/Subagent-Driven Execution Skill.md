@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: executing-plans-with-subagents
 category: skill
@@ -483,3 +483,7 @@ Caveats: the agents are the same model family that wrote the skill; the repo was
 - **Shared format.** [[Planning with Files Skill]] and [[Inline Plan Execution Skill]] use the same layout; a change goes in all three.
 
 **Audit 2026-10-01:** Extracted the `SKILL.md`, `NOTICE.md` and both references; frontmatter parses (name 30 characters, description 802, six portable keys only), body 121 lines, all referenced files present, no wikilinks, client names, personal paths or odd whitespace. Ran every command in `references/worktree-and-run-record.md` on a fixture git repo (clean check, sibling and `.worktrees` worktrees, existing-branch resume error, untracked run folder, `git log BASE..HEAD`, diff stat). Found that `git check-ignore -q .worktrees` returns 1 when `.gitignore` has the suggested `.worktrees/` and the folder does not exist yet, so the worktree always went to the sibling folder; fixed by checking `.worktrees/` with the trailing slash (verified: returns 0 for `.worktrees/`, `.worktrees` and `/.worktrees/` patterns, 1 with no pattern). Also aligned the ledger line with the reference (tests field added, written once the review passes, not "with the last commit", which came before the review). Bumped to 1.2. Subagent dispatch was not re-run in the audit. Same day, trigger pass (version 1.3): the description was narrowed so it no longer claims requests that belong to a neighbouring skill, and now names that skill. Checked with a blind skill-selection test over 66 sample requests (ambiguous picks across all skills fell from 23 to 11; every remaining overlap is a deliberate handoff).
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

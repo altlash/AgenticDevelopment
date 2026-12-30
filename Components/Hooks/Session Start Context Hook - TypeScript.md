@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: session-start-context-typescript
 category: hook
@@ -374,3 +374,7 @@ No matcher, so it fires on `startup`, `resume`, `clear`, and `compact`, for the 
 - **Yarn PnP caveat:** with no `node_modules`, `pm_exec` falls back to `yarn <bin>`, and Yarn runs a *script* with that name before a binary. That only matters if someone adds a script literally named `tsc` or `jest`.
 - **Review fixes (2026-10-01).** Upward walks (`find_package_root`, `find_up`, `find_bin`) now compare against a canonical project root (`pwd -P`). With a trailing slash on `CLAUDE_PROJECT_DIR` or a symlinked project path they used to miss the root and keep climbing, so a `package.json` *above* the project was picked up as the edited file's package. They also fail for files outside the project, and every per-file hook skips those via `in_project` (Prettier was formatting `/tmp/x.ts`). Returned paths are symlink-resolved, so callers should compare them with `project_root`, not the raw `CLAUDE_PROJECT_DIR`. `list_workspaces` now reads only the `packages:` list of `pnpm-workspace.yaml`, tolerating trailing `# comments`; a commented entry used to be dropped (checked: `- "apps/*"   # apps` hid both apps), and pnpm 10's `onlyBuiltDependencies:` list was read as workspace globs. An explicit `packageManager: yarn@1.x` now wins over a stray `.yarnrc.yml`.
 - **Written for macOS's bash 3.2.** No associative arrays or `mapfile`. `globstar` is enabled only if the shell supports it, so a `**` workspace glob degrades to `*` on stock macOS bash. Tested 2026-09-28 on bash 5 against npm 10.9, pnpm 10.28, Yarn 1.22 and 4.18, and Bun 1.4 repos, but not yet run on bash 3.2 itself.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Registered on a React Native app; no run has been confirmed from project files. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.
