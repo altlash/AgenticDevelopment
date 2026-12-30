@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: looking-up-library-docs
 category: skill
@@ -401,3 +401,7 @@ Caveats: the agents are the same model family that wrote the skill; the local-so
 - **Documentation can be wrong or for the wrong version.** The skill prefers sources that cannot be the wrong version, and marks the rest.
 - **It does not check runtime behavior.** It never runs project code; behavior not stated in a source is "not verified".
 - **Upstream seen only as a summary,** and its skill text not at all.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

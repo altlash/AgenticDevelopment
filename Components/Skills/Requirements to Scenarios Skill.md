@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: requirements-to-scenarios
 category: skill
@@ -327,3 +327,7 @@ Caveats: the requester was simulated by the same model family (from a script wri
 - **Repository lookups** rely on the agent finding the feature files and related code; in a large repository this may be slow or shallow.
 - **Design boundary.** *New wording needed* must describe what an actor can observe and stop short of design; the test runs found this easy to cross, so watch it.
 - **Dependencies on stubs.** None. [[Spike and Decision Record Skill]] is built.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

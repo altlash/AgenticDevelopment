@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: verifying-on-a-simulator
 category: skill
@@ -553,3 +553,7 @@ All read on 2026-10-02 through a summarizing fetch tool, not the raw pages; trea
 - **Native builds are out of scope.** A change that needs a rebuild is only verified once someone has produced a build; [[Native Rebuild Reminder Hook - React Native]] says when.
 - **iOS only in version 1.** Android needs its own reference.
 - **Maestro versions move.** Flags and syntax may differ from this documentation read; the skill tells the agent to confirm flags with `--help` and say so when they differ.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; its run record shows simulator flows passing, but not that the skill itself ran. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

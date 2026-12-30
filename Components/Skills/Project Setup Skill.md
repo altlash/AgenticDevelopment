@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: setting-up-project-testing
 category: skill
@@ -769,3 +769,7 @@ When another skill stops for a prerequisite:
 - **Docker and network are the person's to confirm.** The skill never assumes the sandbox it runs in is the machine that will run the tests.
 - **Java and Node only.** CI wiring, registering the test hooks, Cucumber for JavaScript and end-to-end device tests are not covered; a request for them gets a list of what would be needed. The Node references are verified by hand but have not been exercised by the skill itself (see *TODO*).
 - **It will ask a lot on a repository it has not seen.** That is by design (you chose to ask first); the "skip what is seen" rule keeps it short on a known one.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

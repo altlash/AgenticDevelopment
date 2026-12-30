@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: designing-react-native-interfaces
 category: skill
@@ -1290,3 +1290,7 @@ Caveats: the agents are the same model family that wrote the skill; **nothing wa
 ### Sources
 
 react-native 0.87.1, react-native-reanimated 4.7.1 and react-native-safe-area-context 5.10.1 type definitions read locally on 2026-10-02; WCAG 2.x contrast formula; platform touch-target and text-scaling guidance from Apple and Google (cited from general knowledge, not fetched, so marked assumed).
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

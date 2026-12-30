@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: destructive-command-guard
 category: hook
@@ -472,3 +472,7 @@ Since it lives in the shared `.claude/settings.json`, it applies whether the ses
   - **macOS:** `url_host` used `sed`'s `I` flag, which BSD `sed` rejects. On a Mac, every URL host read as empty, so `redis-cli -u redis://…prod…`, `psql postgres://…prod…` and a production `DATABASE_URL` all *passed* as local.
   - **Bypasses now denied:** `rm -r -f`, `--recursive --force`, `rm -r` without `-f`, `~/`, `"$HOME"`, `/*`, `*`, `../..`, quoted `"/"`, `bash -c "rm -rf /"`; `git -C . push --force`, `-uf`, `+refspec`, `--mirror`, `--force` next to `--force-with-lease`; `./mvnw deploy`, `./gradlew publish`, `pnpm -r publish`, `pnpm --filter x publish`, `npx eas-cli submit`; `PGHOST=… psql`, a quoted inline `DATABASE_URL="…prod…"` (it was only logged); `aws --profile prod s3 …` (global options first), `cloudformation delete-stack`, `dynamodb delete-table`, `ec2 terminate-instances`; a LocalStack endpoint in another part of the command.
   - **False positives now passing:** `git push origin feature/main-menu`, `git push … && rm -f x` and `&& docker compose -f …` (read as force-pushes), `mvn -pl deploy-tools test`, `mvn test && ./scripts/deploy.sh`, and a multi-line command where `rm -rf build` and `cd /` were on different lines.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Registered on a React Native app; no run has been confirmed from project files. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

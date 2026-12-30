@@ -84,10 +84,10 @@ Each move is one note at a time, with a dated line under *Promotion log* that sa
 4. The note says when the component should trigger and what it does not do.
 
 **Candidate to incubating**
-5. It is adopted on a real project and its use is being logged.
-6. At least one real run in a fresh session on a real repository, with the outcome written in an evaluation note. Subagent-only testing does not count.
+5. It is installed on a real project, with usage logging set up. Installing is what moves it; no run is needed first, because `incubating` is where it gets tested.
 
 **Incubating to stable**
+6. At least one real run in a fresh session on a real repository, with the outcome written in an evaluation note. Subagent-only testing does not count.
 7. Usage: about 10 real uses across at least 2 projects over at least 3 weeks. A "use" is one session in which the component ran at least once.
 8. Evaluation. A skill beats a no-skill baseline on at least 3 representative tasks and passes a trigger test of about 5 prompts that should fire it and 5 that should not. A hook has a reviewed fire and block log with its false positives understood, and adds under about 500 ms. A reviewer subagent catches seeded defects.
 9. Stability: no behavior-changing edit across its most recent uses, and no open high-severity issue.
@@ -95,7 +95,7 @@ Each move is one note at a time, with a dated line under *Promotion log* that sa
 11. Documentation covers when to use it, when not to, prerequisites, known limits and an honest "tested on" line.
 12. It is released as version `"1.0"`.
 
-A stable component with a regression goes back to `incubating`. Anything unused for about 90 days, or superseded, becomes `retired`.
+A stable component with a regression goes back to `incubating`. An incubating component that is no longer installed on any project goes back to `candidate`. Anything unused for about 90 days, or superseded, becomes `retired`.
 
 ## Pull requests
 

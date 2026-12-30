@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: native-rebuild-reminder
 category: hook
@@ -262,3 +262,7 @@ It runs in parallel with [[Dependency Vulnerability Scan Hook - TypeScript]]'s `
 - **Hoisted and non-hoisted installs both work.** The package is looked for in the workspace's own `node_modules` and at the repo root. That covers pnpm's per-workspace symlinks as well as npm/Yarn hoisting.
 - **With Expo CNG, native-file edits are usually blocked first.** Files under a gitignored `ios/`/`android/` are hard-blocked by [[Protected File Guard Hook - TypeScript]] before this hook would ever see them. The reminders that matter in CNG are for installs, `app.json` / `app.config.*`, and local-module source under `modules/`.
 - **Tested 2026-09-28** on an Expo CNG app, a bare RN app, and a Node API in one repo: a native install (reminded, with Expo steps), a repeat install (deduped), bare Swift edits (reminded once, with the bare steps), Expo `app.json` (reminded) vs bare `app.json` (ignored), `babel.config.js` (Metro restart, no rebuild footer), an Expo local-module Swift file (reminded), plain `.tsx` and API files (silent), and a non-install `Bash` command (silent).
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Registered on a React Native app; its per-session state files from 2026-12-11 show it ran. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

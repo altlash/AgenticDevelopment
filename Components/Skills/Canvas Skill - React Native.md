@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: building-a-skia-canvas
 category: skill
@@ -1453,3 +1453,7 @@ Caveats: the agents are the same model family that wrote the skill; the apps wer
 ### Sources
 
 Installed type definitions and package documentation for Reanimated, react-native-worklets, Gesture Handler and Skia at the versions above. The animated-view limits quoted in the threading reference come from Reanimated's performance guidance as read in documentation, and should be re-checked for the installed version.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

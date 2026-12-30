@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: spiking-and-deciding
 category: skill
@@ -362,3 +362,7 @@ Caveats: the test questions were simple and answerable from public docs; the age
 - **Related skill.** [[Library Docs Lookup Skill]] is built; it reads local sources first and the web only when allowed.
 
 **Audit 2026-10-01:** static checks on the extracted `SKILL.md` and two references (YAML parses, name and description within limits, portable keys only, 104 lines, both referenced files present, publish-safe). Dry run, read literally, of the 15-lookup Flyway question against a fixture with `docs/adr/0001-...` and `0003-...`. No web research or prototype was run. Fixed: the template block in the note used a four-backtick fence around an inner four-backtick fence, so the outer block closed early and the criteria checklist rendered as broken text; the outer fence is now five backticks and the extracted template parses as one block. Fixed: "next unused number" was ambiguous when the folder has gaps; it now says one higher than the highest (1.2). Added [[Repo Orientation Skill]] to `related`, since the body uses it. Same day, trigger pass (version 1.3): the description was narrowed so it no longer claims requests that belong to a neighbouring skill, and now names that skill. Checked with a blind skill-selection test over 66 sample requests (ambiguous picks across all skills fell from 23 to 11; every remaining overlap is a deliberate handoff).
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; the project keeps no trace of a run, so real use is unconfirmed. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

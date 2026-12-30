@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: test-on-edit-typescript
 category: hook
@@ -277,3 +277,7 @@ It fires in parallel with [[Format & Lint Hook - TypeScript (Prettier + ESLint)]
 - **Output is cleaned up for Claude:** `FORCE_COLOR=0`/`NO_COLOR=1`, ANSI codes stripped, lines capped at 300 characters, and stack frames inside `node_modules/` removed. Vitest puts assertion failures in `assertionResults[].failureMessages` rather than the top-level `message` that Jest uses; the script reads whichever is present.
 - **Gesture feel, Apple Pencil input, and Skia rendering can't be meaningfully unit-tested.** This hook covers the pure logic: transform math, hit-testing, sticker-state serialization, and entitlement checks. Device behavior still needs manual or on-device testing, which belongs in the Skia/Reanimated skill or subagent and the eventual playbook, not in a hook.
 - **Tested 2026-09-28** with Jest 30.5 (Babel TypeScript preset) and Vitest 5.0: a transitive pass, a regression, still-failing, fixed, failed-to-run, the over-selection cap, a file with no related tests (silent), and a broken runner config.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Registered on a React Native app; no run has been confirmed from project files. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

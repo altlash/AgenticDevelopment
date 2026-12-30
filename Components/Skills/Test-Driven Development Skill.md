@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: test-first-development
 category: skill
@@ -302,3 +302,7 @@ Caveat: the agents are the same model family that wrote the skill, and the test 
 - **Neighbor skills.** [[Characterization Tests Skill]] and [[Systematic Debugging Skill]] are now built. The `SKILL.md` still refers to them generically ("if the team has one") so it stays valid in repos that lack them.
 
 **Audit 2026-10-01:** Static checks passed (frontmatter parses, name and description within limits, 96 lines, no publish-safe hits, fences intact, no odd whitespace). Ran the git commands from sections 3, 5 and 6 on a fixture repo and a Jest red-green run of the stash-and-reapply flow. Found that `git stash push <file>` fails when the production file is new (untracked), so sections 5 and 6 now say `git stash push -u -- <file>`, verified on tracked and new files; version bumped to 1.3. Updated the stale note about neighbor skills being stubs. Not runnable here: the Gradle and JUnit example (Maven Central and the Gradle plugin portal are blocked), so the Java path is still untested. Same day, trigger pass (version 1.4): the description was narrowed so it no longer claims requests that belong to a neighbouring skill, and now names that skill. Checked with a blind skill-selection test over 66 sample requests (ambiguous picks across all skills fell from 23 to 11; every remaining overlap is a deliberate handoff).
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Installed on a React Native app; test-first work appears in a saved plan there, but no record shows the skill itself ran. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

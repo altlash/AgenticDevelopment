@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: executing-plans-inline
 category: skill
@@ -400,3 +400,7 @@ Caveats: the agents are the same model family that wrote the skill; the repo was
 - **Layout is shared.** [[Planning with Files Skill]] now reuses it for work without a plan.
 - **Upstream seen only as a summary.** Compare with the real file before publishing.
 - **Shared format.** [[Planning with Files Skill]] and [[Subagent-Driven Execution Skill]] use the same layout; a change goes in all three.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. In the 2026-12-11 work on a React Native app, a saved run record (tasks, rulings, findings) shows it was used, though the usage log has no entry for it. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.

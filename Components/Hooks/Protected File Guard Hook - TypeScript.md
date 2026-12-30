@@ -1,6 +1,6 @@
 ---
-maturity: idea
-maturitySince: 2026-12-06
+maturity: incubating
+maturitySince: 2026-12-14
 version: "0.1"
 componentId: protected-file-guard-ts
 category: hook
@@ -344,3 +344,7 @@ It's a hard block (exit 2), like the Java version. It runs in parallel with [[Se
 - **`@generated` is only checked in the first 5 lines**, so a file that merely *mentions* the word further down isn't blocked. A hand-written file that starts with a comment containing `@generated` would be blocked, which is rare and easy to reword.
 - **Exceptions:** for a genuine one-off (resolving a lockfile merge conflict by hand, for example), use a personal override in `.claude/settings.local.json` rather than loosening the shared script, the same guidance as the Java version.
 - **Tested 2026-10-01** with 52 table-driven cases, all passing (the original passed 36). Newly blocked: `PNPM-LOCK.YAML`, `Node_Modules/`, `Migrations/` case variants, a symlinked project folder, a symlink into `node_modules`, NotebookEdit, a migration when the project folder is `apps/api` inside the repo (the old `cat-file` path was relative to the repo root, so it never matched), and `sed -i`/`>>`/`cp`/heredoc/`tee` writes from `Bash`. The original also failed open with `jq` missing or malformed input. Earlier, **2026-09-28**, it was tested with 24 cases against a test monorepo containing an Expo CNG app, a bare RN app, and an API with node-pg-migrate-style, Prisma, and Drizzle migrations. That includes new files that don't exist yet, which is how the Expo case got fixed: the shared helper now resolves the package for a path whose folders don't exist yet.
+
+## Promotion log
+
+- 2026-12-14: idea → incubating. Registered on a React Native app; no run has been confirmed from project files. Incubating because it is installed. The idea-to-candidate checks have not been run, and no evaluation note exists yet.
